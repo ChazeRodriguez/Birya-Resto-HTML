@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resto Cafe & Birria Tacos</title>
+  <style>
+    #myVideo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -1;
+    }
+    body {
+      background-color: beige;
+      color: black;
+    }
+   
+   .reserve{
+    outline: 2px black;
+    color: white;
+   }
+  
+
+    img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    h1 {
+      color: white;
+      text-align: center;
+      transition: color 0.5s ease-in-out;
+    }
+
+    h1:hover {
+      color: transparent;
+      -webkit-text-stroke: 1px white;
+    } 
+    
+
+    header {
+     
+      padding: 30px;
+      text-align: center;
+      font-size: 50px;
+      color: white;
+    }
+
+    .help, .top {
+      text-align: center;
+    }
+
+    .top {
+      width: 100%;
+      height: 100px;
+      background-color: tan; 
+      border-bottom: 2px solid #fa5e04; 
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .top img {
+      width: 80px;
+      height: 80px;
+      margin-left: 25px;
+    }
+
+    .top a {
+      font-size: 20px;
+      color: #000000; 
+      text-decoration: none;
+      margin-right: 25px;
+    }
+
+    .top a:hover {
+      color: wheat;
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <img src="Photos/LOGO.jpeg" width="80" height="80" alt="logo">
+    <p>Bulacan (main branch) - Baguio (via deliveries)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="Webpage_3_(maps).html#Maps">Visit us!</a>
+      <a href="Webpage_1_(Gallery).html#Gallery">Photos & Videos</a>
+      <a href="Webpage_2_(menu).html#Menu">Menu</a>
+      <a href="RestoCafe(home page).html">Home</a>
+    </p>
+  </div>
+
+  <header>
+    <h1>Resto Cafe & Birria Tacos</h1>
+    <img src="Photos/LOGO.jpeg" width="300" height="300" alt="Logo">
+  </header>
+
+  
+
+<div class="reserve">
+<form action="/reservation" method="post">
+    <fieldset>
+      <legend>Reservation Form</legend>
+  
+      <label for="name">Name*</label>
+      <input type="text" name="name" id="name" required>
+  
+      <label for="phone_number">Phone Number*</label>
+      <input type="tel" name="phone_number" id="phone_number" required>
+  
+      <label for="email_address">Email Address</label>
+      <input type="email" name="email_address" id="email_address">
+  
+      <label for="number_of_guests">Number of Guests*</label>
+      <input type="number" name="number_of_guests" id="number_of_guests" required>
+  
+  
+      
+  <label
+   
+  for="date">Date*</label>
+  
+      
+  <input
+   
+  type="date"
+   
+  name="date"
+   
+  id="date"
+   
+  required>
+  
+  
+      
+  <label
+   
+  for="time">Time*</label>
+  
+      
+  <input
+   
+  type="time" name="time" id="time" required>
+  
+      <button type="submit">Submit Reservation</button>
+    </fieldset>
+  </form>
+</div>
+  <video id="myVideo" loop autoplay muted>
+    <source src="Videos/RestoCafe_B_roll.mov" type="video/mp4">
+  </video>
+</body>
+</html>
